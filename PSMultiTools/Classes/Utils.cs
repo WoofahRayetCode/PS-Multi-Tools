@@ -825,14 +825,7 @@ namespace PSMultiTools.Classes
 
                 Console.WriteLine($"Latest available version: " + NewPSMultiToolsVersion); // Output in terminal
 
-                if (string.Compare(PSMultiToolsVersion, NewPSMultiToolsVersion, false) < 0)
-                {
-                    return true;
-                }
-                else
-                {
-                    return false;
-                }
+                return IsNewerVersion(PSMultiToolsVersion, NewPSMultiToolsVersion);
             }
             else
             {
@@ -1306,31 +1299,6 @@ namespace PSMultiTools.Classes
             {
                 return string.Empty;
             }
-        }
-
-        public static bool RenameFolderUsingPowershell(string InputFolderPath, string NewFolderName)
-        {
-            var NewProcessStartInfo = new ProcessStartInfo(OperatingSystem.IsWindows() ? "powershell.exe" : "powershell")
-            {
-                Arguments = $"-NoProfile -Command \"Rename-Item -Path '{InputFolderPath}' -NewName '{NewFolderName}'\"",
-                Verb = OperatingSystem.IsWindows() ? "runas" : "",
-                UseShellExecute = true
-            };
-            var NewPowershellProcess = Process.Start(NewProcessStartInfo);
-
-            if (NewPowershellProcess is null)
-            {
-                return false;
-            }
-
-            NewPowershellProcess.WaitForExit();
-
-            int PowershellProcessExitCode = NewPowershellProcess.ExitCode;
-            string ParentInputFolder = Path.GetDirectoryName(InputFolderPath)!;
-            string NewFolderPath = Path.Combine(ParentInputFolder, NewFolderName);
-            bool RenameSucceeded = PowershellProcessExitCode == 0 && !Directory.Exists(InputFolderPath) && Directory.Exists(NewFolderPath);
-
-            return RenameSucceeded;
         }
 
         public static string GetDownloadsFolderPath()

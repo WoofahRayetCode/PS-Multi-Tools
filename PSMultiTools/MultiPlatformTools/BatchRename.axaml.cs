@@ -69,7 +69,7 @@ public partial class BatchRename : Window
                     foreach (var FoundBackup in AdjustedDirectories)
                         RenameLogTextBox.Text += $"{FoundBackup}" + "\r\n";
 
-                    var box = MessageBoxManager.GetMessageBoxStandard("Rename confirmation", "Changing a directory name requires admin privileges in most cases, especially if the user access is broken." + "A PowerShell window requesting admin privileges will pop up for each directory. Please confirm it order to rename the folder properly." + Environment.NewLine + "Confirm with 'Yes' or 'No' to abort the renaming operation.", ButtonEnum.YesNo, MsBox.Avalonia.Enums.Icon.Question);
+                    var box = MessageBoxManager.GetMessageBoxStandard("Rename confirmation", "Rename the selected backup folders using the chosen naming scheme." + Environment.NewLine + "Confirm with 'Yes' or 'No' to abort the renaming operation.", ButtonEnum.YesNo, MsBox.Avalonia.Enums.Icon.Question);
                     var boxresult = await box.ShowWindowDialogAsync(this);
                     if (boxresult == ButtonResult.Yes)
                     {
@@ -116,7 +116,7 @@ public partial class BatchRename : Window
                                         try
                                         {
                                             RenameLogTextBox.Text += $"Moving {BackupDirectory} -> {DestinationPath}" + "\r\n";
-                                            if (Utils.RenameFolderUsingPowershell(BackupDirectory!, GameTitle))
+                                            if (Utils.RenameFolder(BackupDirectory!, GameTitle))
                                             {
                                                 RenameLogTextBox.Text += $"Processed {BackupDirectory} -> {DestinationPath}" + "\r\n";
                                             }
@@ -145,7 +145,7 @@ public partial class BatchRename : Window
                                         try
                                         {
                                             RenameLogTextBox.Text += $"Moving {BackupDirectory} -> {DestinationPath}" + "\r\n";
-                                            if (Utils.RenameFolderUsingPowershell(BackupDirectory!, DestinationFolderName))
+                                            if (Utils.RenameFolder(BackupDirectory!, DestinationFolderName))
                                             {
                                                 RenameLogTextBox.Text += $"Processed {BackupDirectory} -> {DestinationPath}" + "\r\n";
                                             }
@@ -178,7 +178,7 @@ public partial class BatchRename : Window
                                             try
                                             {
                                                 RenameLogTextBox.Text += $"Moving {BackupDirectory} -> {DestinationPath}" + "\r\n";
-                                                if (Utils.RenameFolderUsingPowershell(BackupDirectory!, DestinationFolderName))
+                                                if (Utils.RenameFolder(BackupDirectory!, DestinationFolderName))
                                                 {
                                                     RenameLogTextBox.Text += $"Processed {BackupDirectory} -> {DestinationPath}" + "\r\n";
                                                 }

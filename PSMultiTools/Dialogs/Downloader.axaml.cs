@@ -1,19 +1,14 @@
 using Avalonia.Controls;
-using Avalonia.Interactivity;
 using Avalonia.Platform;
 using Avalonia.Threading;
 using IronSoftware.Drawing;
 using MsBox.Avalonia;
 using MsBox.Avalonia.Enums;
 using PSMultiTools.Classes;
-using PSMultiTools.PS5.Tools.GamePatches;
 using System;
 using System.ComponentModel;
 using System.Diagnostics;
 using System.IO;
-using System.Net.Http;
-using System.Net.Security;
-using System.Security.Cryptography.X509Certificates;
 using System.Threading;
 using System.Threading.Tasks;
 
@@ -25,369 +20,199 @@ public partial class Downloader : Window
     public string PackageTitleID = "";
     public string PackageContentID = "";
 
-    private HttpClient DownloadClient = new();
-    public bool IsDownloadClientBusy = false;
-    private CancellationTokenSource DownloadClientCTS = new();
+    public bool IsDownloadClientBusy { get; private set; }
+    private CancellationTokenSource? DownloadClientCTS;
+    private bool IsClosed;
 
     public AnyBitmap? DownloadIcon = null;
     public DownloadQueueItem? DownloadQueueItem = null;
-    public bool DownloadCompleted = false;
+    public bool DownloadCompleted { get; private set; }
     public string DownloadFileName = "";
 
     public Downloader()
     {
         InitializeComponent();
-
         DownloadProgressBar.Value = 0;
-        Loaded += Downloader_Loaded;
+        DownloadImage.Source = new Avalonia.Media.Imaging.Bitmap(AssetLoader.Open(new Uri("avares://PSMultiTools/Images/PKG.png")));
         Closing += Downloader_Closing;
+        Closed += (_, _) => IsClosed = true;
     }
 
-    private static HttpClient SetHttpClientServerCertificateCustomValidationCallback()
+    public async Task<bool> CreateCatalogDownload(string relativePath, bool ModifyName = false, string NewName = "", string FileSize = "")
     {
-        var NewHttpClientHandler = new HttpClientHandler() { ServerCertificateCustomValidationCallback = new Func<HttpRequestMessage, X509Certificate2?, X509Chain?, SslPolicyErrors, bool>(static (httpRequestMessage, cert, cetChain, policyErrors) => true) };
-        return new HttpClient(NewHttpClientHandler);
-    }
-
-    private void Downloader_Loaded(object? sender, RoutedEventArgs e)
-    {
-        if (Dispatcher.UIThread.CheckAccess() == false)
+        try
         {
-            Dispatcher.UIThread.Invoke(() => DownloadImage.Source = new Avalonia.Media.Imaging.Bitmap(AssetLoader.Open(new Uri("avares://PSMultiTools/Images/PKG.png", UriKind.RelativeOrAbsolute))));
+            Uri source = Utils.GetCatalogDownloadUri(relativePath);
+            return await CreateNewDownload(source.AbsoluteUri, ModifyName, NewName, FileSize);
         }
-        else
+        catch (Exception ex)
         {
-            DownloadImage.Source = new Avalonia.Media.Imaging.Bitmap(AssetLoader.Open(new Uri("avares://PSMultiTools/Images/PKG.png", UriKind.RelativeOrAbsolute)));
-        }
-
-        // Allows downloading with certificate errors
-        DownloadClient = SetHttpClientServerCertificateCustomValidationCallback();
-    }
-
-    public async Task<bool> CreateNewDownload(string Source, bool ModifyName = false, string NewName = "", string FileSize = "")
-    {
-        if (Dispatcher.UIThread.CheckAccess() == false)
-        {
-            Dispatcher.UIThread.Invoke(() =>
-            {
-                if (DownloadIcon is not null) DownloadImage.Source = new Avalonia.Media.Imaging.Bitmap(DownloadIcon.GetStream());
-            });
-        }
-        else if (DownloadIcon is not null)
-            DownloadImage.Source = new Avalonia.Media.Imaging.Bitmap(DownloadIcon.GetStream());
-
-        // Get file name of requested download
-        string FileName = Utils.GetFilenameFromUrl(new Uri(Source));
-        if (!string.IsNullOrEmpty(FileName))
-        {
-
-            DownloadFileName = FileName;
-
-            // Change the file name for .pkgs
-            if (ModifyName == true & !string.IsNullOrEmpty(NewName))
-            {
-                FileName = NewName;
-            }
-
-            // Get size of requested download
-            double URLFileSize = await Utils.WebFileSize(Source);
-            if (URLFileSize > 0)
-            {
-                if (Dispatcher.UIThread.CheckAccess() == false)
-                {
-                    Dispatcher.UIThread.Invoke(() =>
-                    {
-                        DownloadFileSizeTB.Text = "File Size: " + URLFileSize.ToString() + " MB";
-                        FileToDownloadTB.Text = "Downloading " + FileName + " ...";
-                    });
-                }
-                else
-                {
-                    DownloadFileSizeTB.Text = "File Size: " + URLFileSize.ToString() + " MB";
-                    FileToDownloadTB.Text = "Downloading " + FileName + " ...";
-                }
-
-                // Prompt for new file name if download already exists in the Downloads folder
-                if (File.Exists(Path.Combine(Utils.GetDownloadsFolderPath(), FileName)))
-                {
-                    var NewInputDialog = new InputDialog() { Title = FileName + " already exists in the Downloads folder" };
-                    NewInputDialog.NewValueTextBox.Text = FileName;
-                    NewInputDialog.InputDialogTitleTextBlock.Text = "Please enter a new name for the file or leave it to overwrite the existing file:";
-                    NewInputDialog.ConfirmButton.Content = "Confirm";
-
-                    string NewSaveFileName = await NewInputDialog.ShowDialog<string>(this);
-                    if (!string.IsNullOrEmpty(NewSaveFileName))
-                    {
-                        DownloadFileName = NewSaveFileName;
-                        await DownloadFileWithProgressAsync(Source, Path.Combine(Utils.GetDownloadsFolderPath(), NewSaveFileName));
-                    }
-                    else
-                    {
-                        await DownloadFileWithProgressAsync(Source, Path.Combine(Utils.GetDownloadsFolderPath(), FileName));
-                    }
-                }
-                else
-                {
-                    await DownloadFileWithProgressAsync(Source, Path.Combine(Utils.GetDownloadsFolderPath(), FileName));
-                }
-
-                return true;
-            }
-            // Set file size from 
-            else if (!string.IsNullOrEmpty(FileSize))
-            {
-
-                if (Dispatcher.UIThread.CheckAccess() == false)
-                {
-                    Dispatcher.UIThread.Invoke(() =>
-                    {
-                        DownloadFileSizeTB.Text = "File Size: " + FileSize;
-                        FileToDownloadTB.Text = "Downloading " + FileName + " ...";
-                    });
-                }
-                else
-                {
-                    DownloadFileSizeTB.Text = "File Size: " + FileSize;
-                    FileToDownloadTB.Text = "Downloading " + FileName + " ...";
-                }
-
-                // Prompt for new file name if download already exists in the Downloads folder
-                if (File.Exists(Path.Combine(Utils.GetDownloadsFolderPath(), FileName)))
-                {
-                    var NewInputDialog = new InputDialog() { Title = FileName + " already exists in the Downloads folder" };
-                    NewInputDialog.NewValueTextBox.Text = FileName;
-                    NewInputDialog.InputDialogTitleTextBlock.Text = "Please enter a new name for the file or leave it to overwrite the existing file:";
-                    NewInputDialog.ConfirmButton.Content = "Confirm";
-
-                    string NewSaveFileName = await NewInputDialog.ShowDialog<string>(this);
-                    if (!string.IsNullOrEmpty(NewSaveFileName))
-                    {
-                        DownloadFileName = NewSaveFileName;
-                        await DownloadFileWithProgressAsync(Source, Path.Combine(Utils.GetDownloadsFolderPath(), NewSaveFileName));
-                    }
-                    else
-                    {
-                        await DownloadFileWithProgressAsync(Source, Path.Combine(Utils.GetDownloadsFolderPath(), FileName));
-                    }
-                }
-                else
-                {
-                    await DownloadFileWithProgressAsync(Source, Path.Combine(Utils.GetDownloadsFolderPath(), FileName));
-                }
-
-                return true;
-            }
-            else
-            {
-                return false;
-            }
-        }
-        else
-        {
+            await ShowErrorAsync(ex.Message);
             return false;
         }
     }
 
-    public async Task DownloadFileWithProgressAsync(string FileUrl, string SavePath)
+    public async Task<bool> CreateNewDownload(string Source, bool ModifyName = false, string NewName = "", string FileSize = "")
     {
+        if (!Dispatcher.UIThread.CheckAccess())
+            return await Dispatcher.UIThread.InvokeAsync(() => CreateNewDownload(Source, ModifyName, NewName, FileSize));
+
+        if (IsClosed || IsDownloadClientBusy)
+            return false;
+
+        IsDownloadClientBusy = true;
+        DownloadCompleted = false;
+        using var cancellation = new CancellationTokenSource();
+        DownloadClientCTS = cancellation;
+        string savePath;
         try
         {
-            using (DownloadClient)
-            using (var NewHttpResponseMessage = await DownloadClient.GetAsync(FileUrl, HttpCompletionOption.ResponseHeadersRead))
+            if (!Uri.TryCreate(Source, UriKind.Absolute, out var source) || source.Scheme is not ("http" or "https"))
+                throw new ArgumentException("Enter a valid HTTP or HTTPS download URL.");
+
+            string fileName = ModifyName && !string.IsNullOrWhiteSpace(NewName)
+                ? NewName : Uri.UnescapeDataString(source.Segments[^1]);
+            Utils.ValidateFileName(fileName);
+
+            if (DownloadIcon is not null)
+                DownloadImage.Source = new Avalonia.Media.Imaging.Bitmap(DownloadIcon.GetStream());
+
+            DownloadProgressBar.Value = 0;
+            DownloadProgressBar.IsIndeterminate = true;
+            DownloadFileSizeTB.Text = "File Size: " + (string.IsNullOrWhiteSpace(FileSize) ? "Unknown" : FileSize);
+            string downloadsFolder = Utils.GetDownloadsFolderPath();
+            savePath = Path.Combine(downloadsFolder, fileName);
+            if (File.Exists(savePath))
             {
-                if (NewHttpResponseMessage.IsSuccessStatusCode)
+                var input = new InputDialog { Title = fileName + " already exists in the Downloads folder" };
+                input.NewValueTextBox.Text = fileName;
+                input.InputDialogTitleTextBlock.Text = "Enter a new name, or keep the current name to overwrite the existing file:";
+                input.ConfirmButton.Content = "Confirm";
+                string? newFileName = await input.ShowDialog<string?>(this);
+                if (newFileName is null)
                 {
-
-                    DownloadClientCTS = new CancellationTokenSource();
-                    var DownloadCancellationToken = DownloadClientCTS.Token;
-                    IsDownloadClientBusy = true;
-
-                    long TotalBytes = NewHttpResponseMessage.Content.Headers.ContentLength.GetValueOrDefault(0L);
-                    using var ResponseStream = await NewHttpResponseMessage.Content.ReadAsStreamAsync(DownloadCancellationToken);
-
-                    using var NewFileStream = new FileStream(SavePath, FileMode.Create, FileAccess.Write, FileShare.None, 8192, true);
-                    var Buffer = new byte[8192];
-                    long TotalBytesRead = 0;
-                    int BytesRead;
-
-                    var NewStopwatch = new Stopwatch();
-                    NewStopwatch.Start();
-
-                    do
-                    {
-                        BytesRead = await ResponseStream.ReadAsync(Buffer, DownloadCancellationToken);
-                        if (BytesRead == 0)
-                            break;
-
-                        await NewFileStream.WriteAsync(Buffer.AsMemory(0, BytesRead));
-
-                        TotalBytesRead += BytesRead;
-
-                        double ElapsedSeconds = NewStopwatch.Elapsed.TotalSeconds;
-                        double DownloadSpeed = TotalBytesRead / ElapsedSeconds;
-                        double SpeedInKbps = DownloadSpeed / 1024;
-                        double ETAInSeconds = TotalBytes > 0 ? (TotalBytes - TotalBytesRead) / DownloadSpeed : 0;
-
-                        // Display progress
-                        if (TotalBytes > 0)
-                        {
-                            double DLProgress = TotalBytesRead * 100 / (double)TotalBytes;
-
-                            if (Dispatcher.UIThread.CheckAccess() == false)
-                            {
-                                Dispatcher.UIThread.Invoke(() =>
-                                {
-                                    DownloadETA.Text = $"ETA: {ETAInSeconds:F0} seconds left";
-                                    DownloadSpeedTB.Text = $"Speed: {SpeedInKbps:F2} KB/s";
-                                    DownloadProgressBar.Value = DLProgress;
-                                });
-                            }
-
-                            else
-                            {
-                                DownloadETA.Text = $"ETA: {ETAInSeconds:F0} seconds left";
-                                DownloadSpeedTB.Text = $"Speed: {SpeedInKbps:F2} KB/s";
-                                DownloadProgressBar.Value = DLProgress;
-                            }
-                        }
-                    }
-                    while (true);
-
-                    NewStopwatch.Stop();
-
-                    if (Dispatcher.UIThread.CheckAccess() == false)
-                    {
-                        Dispatcher.UIThread.Invoke(() => FileToDownloadTB.Text = "Download finished");
-                    }
-                    else
-                    {
-                        FileToDownloadTB.Text = "Download finished";
-                    }
-
-                    // For PS5 game patches
-                    if (DownloadQueueItem is not null)
-                    {
-                        if (!string.IsNullOrEmpty(DownloadQueueItem.FileName))
-                        {
-                            // Update progress in PS5GamePatches (if open)
-                            var AppLifetime = (Avalonia.Controls.ApplicationLifetimes.IClassicDesktopStyleApplicationLifetime)Avalonia.Application.Current!.ApplicationLifetime!;
-                            foreach (Window OpenWin in AppLifetime.Windows)
-                            {
-                                if (OpenWin is PS5GamePatches PS5GamePatchesWindow)
-                                {
-                                    PS5GamePatches OpenGamePatchesWindow = PS5GamePatchesWindow;
-                                    foreach (var DownloadItem in OpenGamePatchesWindow.DownloadQueueListBox.Items)
-                                    {
-                                        DownloadQueueItem DownloadItemAsDownloadQueueItem = (DownloadQueueItem)DownloadItem!;
-                                        if ((DownloadItemAsDownloadQueueItem.FileName ?? "") == (DownloadQueueItem.FileName ?? ""))
-                                        {
-                                            DownloadItemAsDownloadQueueItem.DownloadState = "Downloaded";
-                                            break;
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    }
-
-                    DownloadCompleted = true;
+                    SetQueueState("Download canceled");
+                    return false;
                 }
+                if (!string.IsNullOrWhiteSpace(newFileName))
+                    fileName = newFileName;
+                Utils.ValidateFileName(fileName);
+                savePath = Path.Combine(downloadsFolder, fileName);
             }
 
-            if (DownloadCompleted)
+            cancellation.Token.ThrowIfCancellationRequested();
+            DownloadFileName = fileName;
+            FileToDownloadTB.Text = "Downloading " + fileName + " ...";
+            SetQueueState("Download started");
+            var clock = Stopwatch.StartNew();
+            var progress = new Progress<DownloadProgress>(value =>
             {
-                IsDownloadClientBusy = false;
-
-                // Prompt for extracting a downloaded archive and opening the downloads folder
-                if (DownloadFileName.EndsWith(".zip") || DownloadFileName.EndsWith(".7z") || DownloadFileName.EndsWith(".rar"))
+                if (IsClosed || !IsDownloadClientBusy)
+                    return;
+                double speed = value.BytesReceived / Math.Max(clock.Elapsed.TotalSeconds, 0.001);
+                DownloadSpeedTB.Text = $"Speed: {speed / 1024:F2} KB/s";
+                if (value.TotalBytes.HasValue)
                 {
-                    var box = MessageBoxManager.GetMessageBoxStandard("Extract download ?", "Download completed!" + Environment.NewLine + "The downloaded file is an archive that can be extracted, do you want to extract it now ?", ButtonEnum.YesNo, MsBox.Avalonia.Enums.Icon.Question);
-                    var boxresult = await box.ShowWindowDialogAsync(this);
-                    if (boxresult == ButtonResult.Yes)
-                    {
-
-                        // Check and extract the downloaded archive into the downloads folder
-                        string DownloadedFile = Path.Combine(Utils.GetDownloadsFolderPath(), DownloadFileName);
-                        if (File.Exists(DownloadedFile))
-                        {
-
-                            Process ArchiveExtractor = new();
-                            ArchiveExtractor.StartInfo.FileName = OperatingSystem.IsWindows() ? Path.Combine(Environment.CurrentDirectory, "Tools", "7z.exe") : Path.Combine(Environment.CurrentDirectory, "Tools", "7zz");
-                            ArchiveExtractor.StartInfo.Arguments = $"x \"{DownloadedFile}\" -o\"{Utils.EnsureTrailingSeparator(Utils.GetDownloadsFolderPath())}\" -y";
-                            ArchiveExtractor.StartInfo.UseShellExecute = false;
-                            ArchiveExtractor.StartInfo.CreateNoWindow = true;
-                            ArchiveExtractor.Start();
-                            await ArchiveExtractor.WaitForExitAsync();
-                            ArchiveExtractor.Close();
-
-                            var box2 = MessageBoxManager.GetMessageBoxStandard("Completed", "Extraction done!" + Environment.NewLine + "Do you want to open the Downloads folder ?", ButtonEnum.YesNo, MsBox.Avalonia.Enums.Icon.Question);
-                            var boxresult2 = await box2.ShowWindowDialogAsync(this);
-                            if (boxresult2 == ButtonResult.Yes)
-                            {
-                                Utils.OpenDownloadsFolder();
-                            }
-                        }
-                        else
-                        {
-                            var box3 = MessageBoxManager.GetMessageBoxStandard("Completed", "Could not find the downloaded archive.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-                            var box4 = MessageBoxManager.GetMessageBoxStandard("Completed", "Do you want to open the Downloads folder ?", ButtonEnum.YesNo, MsBox.Avalonia.Enums.Icon.Question);
-                            await box3.ShowWindowAsync();
-                            var boxresult4 = await box4.ShowWindowDialogAsync(this);
-                            if (boxresult4 == ButtonResult.Yes)
-                            {
-                                Utils.OpenDownloadsFolder();
-                            }
-                        }
-                    }
-                    else
-                    {
-                        var box5 = MessageBoxManager.GetMessageBoxStandard("Completed", "Do you want to open the Downloads folder ?", ButtonEnum.YesNo, MsBox.Avalonia.Enums.Icon.Question);
-                        var boxresult5 = await box5.ShowWindowDialogAsync(this);
-                        if (boxresult5 == ButtonResult.Yes)
-                        {
-                            Utils.OpenDownloadsFolder();
-                        }
-                    }
+                    long total = value.TotalBytes.Value;
+                    DownloadFileSizeTB.Text = "File Size: " + Utils.HumanReadableBytes(total);
+                    DownloadProgressBar.IsIndeterminate = false;
+                    DownloadProgressBar.Value = total > 0 ? value.BytesReceived * 100d / total : 100;
+                    DownloadETA.Text = speed > 0 ? $"ETA: {(total - value.BytesReceived) / speed:F0} seconds left" : "Time left: calculating...";
                 }
-                else
-                {
-                    var box6 = MessageBoxManager.GetMessageBoxStandard("Completed", "Download completed!" + Environment.NewLine + "Do you want to open the Downloads folder ?", ButtonEnum.YesNo, MsBox.Avalonia.Enums.Icon.Question);
-                    var boxresult6 = await box6.ShowWindowDialogAsync(this);
-                    if (boxresult6 == ButtonResult.Yes)
-                    {
-                        Utils.OpenDownloadsFolder();
-                    }
-                }
-            }
-            else
-            {
-                var box7 = MessageBoxManager.GetMessageBoxStandard("Info", "Download canceled.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Warning);
-                await box7.ShowWindowAsync();
-            }
+            });
+
+            await DownloadService.Shared.DownloadAsync(source, savePath, progress, cancellation.Token);
+            DownloadCompleted = true;
+            SetQueueState("Downloaded");
+            FileToDownloadTB.Text = "Download finished";
+            DownloadProgressBar.IsIndeterminate = false;
+            DownloadProgressBar.Value = 100;
+            DownloadETA.Text = "Download complete";
         }
         catch (OperationCanceledException)
         {
-            var box8 = MessageBoxManager.GetMessageBoxStandard("Info", "Download canceled.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Warning);
-            await box8.ShowWindowAsync();
+            SetQueueState("Download canceled");
+            if (!IsClosed) FileToDownloadTB.Text = "Download canceled";
+            return false;
         }
         catch (Exception ex)
         {
-            var box9 = MessageBoxManager.GetMessageBoxStandard("", ex.ToString(), ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Warning);
-            await box9.ShowWindowAsync();
+            SetQueueState("Download failed");
+            await ShowErrorAsync(ex.Message);
+            return false;
         }
         finally
         {
-            DownloadClientCTS?.Dispose();
+            IsDownloadClientBusy = false;
+            DownloadClientCTS = null;
+            DownloadProgressBar.IsIndeterminate = false;
+            // Only this operation owns disposal; closing the window just requests cancellation.
+        }
+
+        if (!IsClosed)
+        {
+            try { await OfferExtractionAsync(savePath); }
+            catch (Exception ex) { await ShowErrorAsync("The file was downloaded, but the follow-up action failed." + Environment.NewLine + ex.Message); }
+        }
+        return true;
+    }
+
+    private void SetQueueState(string state)
+    {
+        if (DownloadQueueItem is not null)
+            DownloadQueueItem.DownloadState = state;
+    }
+
+    private async Task ShowErrorAsync(string message)
+    {
+        if (!Dispatcher.UIThread.CheckAccess())
+        {
+            await Dispatcher.UIThread.InvokeAsync(() => ShowErrorAsync(message));
+            return;
+        }
+        if (IsClosed) return;
+        if (!DownloadCompleted) FileToDownloadTB.Text = "Download failed";
+        var box = MessageBoxManager.GetMessageBoxStandard("Download error", message, ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
+        await box.ShowWindowAsync();
+    }
+
+    private async Task OfferExtractionAsync(string downloadedFile)
+    {
+        string extension = Path.GetExtension(downloadedFile);
+        if (extension.Equals(".zip", StringComparison.OrdinalIgnoreCase) ||
+            extension.Equals(".7z", StringComparison.OrdinalIgnoreCase) ||
+            extension.Equals(".rar", StringComparison.OrdinalIgnoreCase))
+        {
+            var box = MessageBoxManager.GetMessageBoxStandard("Extract download?", "Download completed! Extract the archive now?", ButtonEnum.YesNo, MsBox.Avalonia.Enums.Icon.Question);
+            if (await box.ShowWindowDialogAsync(this) == ButtonResult.Yes && !IsClosed)
+            {
+                using var extractor = new Process();
+                extractor.StartInfo.FileName = OperatingSystem.IsWindows()
+                    ? Path.Combine(Environment.CurrentDirectory, "Tools", "7z.exe")
+                    : Path.Combine(Environment.CurrentDirectory, "Tools", "7zz");
+                extractor.StartInfo.UseShellExecute = false;
+                extractor.StartInfo.CreateNoWindow = true;
+                extractor.StartInfo.ArgumentList.Add("x");
+                extractor.StartInfo.ArgumentList.Add(downloadedFile);
+                extractor.StartInfo.ArgumentList.Add("-o" + Utils.GetDownloadsFolderPath());
+                extractor.StartInfo.ArgumentList.Add("-y");
+                extractor.Start();
+                await extractor.WaitForExitAsync();
+                if (extractor.ExitCode != 0)
+                    throw new IOException($"Archive extraction failed (exit code {extractor.ExitCode}).");
+            }
+        }
+
+        if (!IsClosed)
+        {
+            var box = MessageBoxManager.GetMessageBoxStandard("Completed", "Do you want to open the Downloads folder?", ButtonEnum.YesNo, MsBox.Avalonia.Enums.Icon.Question);
+            if (await box.ShowWindowDialogAsync(this) == ButtonResult.Yes)
+                Utils.OpenDownloadsFolder();
         }
     }
 
     private void Downloader_Closing(object? sender, CancelEventArgs e)
     {
-        if (IsDownloadClientBusy && DownloadClientCTS is not null)
-        {
-            DownloadClientCTS.Cancel();
-            DownloadClientCTS.Dispose();
-        }
+        DownloadClientCTS?.Cancel();
     }
-
 }

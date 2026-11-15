@@ -3,4 +3,5 @@
     <File Path=".editorconfig" />
   </Folder>
   <Project Path="PSMultiTools/PSMultiTools.csproj" />
+  <Project Path="PSMultiTools.Tests/PSMultiTools.Tests.csproj" />
 </Solution>

@@ -24,9 +24,8 @@ public partial class PS1Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps1/freepsxboot-2.1.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps1/freepsxboot-2.1.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -35,9 +34,8 @@ public partial class PS1Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps1/tonyhax-v1.4.5.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps1/tonyhax-v1.4.5.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -46,9 +44,8 @@ public partial class PS1Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps1/tonyhax-international-v1.5.1.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps1/tonyhax-international-v1.5.1.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -61,9 +58,8 @@ public partial class PS1Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps1/aprip-v1.0.9-windows-x86_64-static.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps1/aprip-v1.0.9-windows-x86_64-static.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -138,9 +134,8 @@ public partial class PS1Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps1/psexe2rom_1.0.2_windows_x86_64.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps1/psexe2rom_1.0.2_windows_x86_64.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -149,9 +144,8 @@ public partial class PS1Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps1/psx80mp-v2.0-windows-x86_64.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps1/psx80mp-v2.0-windows-x86_64.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }

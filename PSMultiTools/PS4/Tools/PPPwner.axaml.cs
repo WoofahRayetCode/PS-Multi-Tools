@@ -545,19 +545,12 @@ public partial class PPPwner : Window
         {
             try
             {
-                if (await Utils.IsURLValid("http://X.X.X.X/ps4/ex/goldhen_v2.4b18.7.bin"))
+                Uri goldHENUri = Utils.GetCatalogDownloadUri("ps4/ex/goldhen_v2.4b18.7.bin");
+                if (await Utils.IsURLValid(goldHENUri.AbsoluteUri))
                 {
 
-                    string GoldHENURL = "http://X.X.X.X/ps4/ex/goldhen_v2.4b18.7.bin";
                     string DestinationPath = Path.Combine(FBDResult, "goldhen.bin");
-
-                    using (var NewHttpClient = new HttpClient())
-                    {
-                        using var NewHttpResponseMessage = await NewHttpClient.GetAsync(GoldHENURL, HttpCompletionOption.ResponseHeadersRead);
-                        NewHttpResponseMessage.EnsureSuccessStatusCode();
-                        using var NewFileStream = new FileStream(DestinationPath, FileMode.Create, FileAccess.Write, FileShare.None);
-                        await NewHttpResponseMessage.Content.CopyToAsync(NewFileStream);
-                    }
+                    await DownloadService.Shared.DownloadAsync(goldHENUri, DestinationPath);
 
                     var box = MessageBoxManager.GetMessageBoxStandard("Info", "GoldHEN downloaded to : " + FBDResult + "goldhen.bin", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Info);
                     await box.ShowWindowAsync();
@@ -568,9 +561,9 @@ public partial class PPPwner : Window
                     await box.ShowWindowAsync();
                 }
             }
-            catch (Exception)
+            catch (Exception ex)
             {
-                var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not copy GoldHEN to selected USB drive.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
+                var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download GoldHEN to the selected USB drive." + Environment.NewLine + ex.Message, ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
                 await box.ShowWindowAsync();
             }
         }

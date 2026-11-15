@@ -662,10 +662,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/hb/AvatarChanger_v1.00.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/hb/AvatarChanger_v1.00.pkg") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -686,10 +684,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/hb/PS2NetworkELFLoader/VMC0-PS5-6-50.card") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/hb/PS2NetworkELFLoader/VMC0-PS5-6-50.card") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -698,10 +694,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/hb/PS2NetworkGameLoader/mast1c0re-ps2-network-game-loader-PS5-6-50.elf") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/hb/PS2NetworkGameLoader/mast1c0re-ps2-network-game-loader-PS5-6-50.elf") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -710,10 +704,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true, PackageConsole = "PS5" };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/pkg/InternetBrowserPS5.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/pkg/InternetBrowserPS5.pkg") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -722,10 +714,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true, PackageConsole = "PS5" };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/pkg/StorePreviewPS5.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/pkg/StorePreviewPS5.pkg") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -734,10 +724,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true, PackageConsole = "PS5" };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/hb/FPKGi_v1.01.1.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/hb/FPKGi_v1.01.1.pkg") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -746,10 +734,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true, PackageConsole = "PS5" };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/pkg/GameHubPreviewPS5.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/pkg/GameHubPreviewPS5.pkg") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -758,10 +744,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true, PackageConsole = "PS5" };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/pkg/DebugSettingsPS5.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/pkg/DebugSettingsPS5.pkg") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -770,10 +754,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true, PackageConsole = "PS5" };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/pkg/PSMultiToolsHost.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/pkg/PSMultiToolsHost.pkg") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -818,10 +800,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true, PackageConsole = "PS5" };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/hb/Store-R2-PS5.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/hb/Store-R2-PS5.pkg") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -830,10 +810,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true, PackageConsole = "PS5" };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/hb/ItemzflowGameManager_v1.14.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/hb/ItemzflowGameManager_v1.14.pkg") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -842,10 +820,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true, PackageConsole = "PS5" };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/hb/PS5-Xplorer_v1.04.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/hb/PS5-Xplorer_v1.04.pkg") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -854,10 +830,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true, PackageConsole = "PS5" };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/hb/ps5-self-decrypter_v0.3.elf") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/hb/ps5-self-decrypter_v0.3.elf") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -1162,10 +1136,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/fw/recovery/04.03/PS5UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/fw/recovery/04.03/PS5UPDATE.PUP") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -1174,10 +1146,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/fw/system/04.03/PS5UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/fw/system/04.03/PS5UPDATE.PUP") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -1186,10 +1156,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/fw/recovery/04.51/PS5UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/fw/recovery/04.51/PS5UPDATE.PUP") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -1198,10 +1166,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/fw/system/04.51/PS5UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/fw/system/04.51/PS5UPDATE.PUP") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -1210,10 +1176,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/fw/recovery/05.50/PS5UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/fw/recovery/05.50/PS5UPDATE.PUP") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -1222,10 +1186,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/fw/system/05.50/PS5UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/fw/system/05.50/PS5UPDATE.PUP") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -1234,10 +1196,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/fw/recovery/06.50/PS5UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/fw/recovery/06.50/PS5UPDATE.PUP") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -1246,10 +1206,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/fw/system/06.50/PS5UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/fw/system/06.50/PS5UPDATE.PUP") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -1258,10 +1216,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/fw/recovery/07.61/PS5UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/fw/recovery/07.61/PS5UPDATE.PUP") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -1270,10 +1226,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/fw/system/07.61/PS5UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/fw/system/07.61/PS5UPDATE.PUP") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -1282,10 +1236,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/fw/recovery/10.01/PS5UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/fw/recovery/10.01/PS5UPDATE.PUP") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -1294,10 +1246,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/fw/system/10.01/PS5UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/fw/system/10.01/PS5UPDATE.PUP") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }
@@ -1317,7 +1267,7 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/ex/PS5-IPV6-Kernel-Exploit-1.03.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/ex/PS5-IPV6-Kernel-Exploit-1.03.zip") == false)
         {
 
             NewDownloader.Close();
@@ -1538,10 +1488,8 @@ public partial class PS5Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps5/ex/NFlix/PS5_PPSA01615_v6.00.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps5/ex/NFlix/PS5_PPSA01615_v6.00.pkg") == false)
         {
-            var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-            await box.ShowWindowAsync();
             NewDownloader.Close();
         }
     }

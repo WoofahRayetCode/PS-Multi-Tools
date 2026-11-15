@@ -174,9 +174,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/Advanced_Power_Options_v1.11.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/Advanced_Power_Options_v1.11.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -185,9 +184,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/PS3AdvancedTools_v1.0.1.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/PS3AdvancedTools_v1.0.1.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -218,9 +216,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/ArtemisPS3-GUI-r6.3..pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/ArtemisPS3-GUI-r6.3..pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -240,9 +237,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/Awesome_MountPoint_Manager_1.1a.AllCFW.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/Awesome_MountPoint_Manager_1.1a.AllCFW.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -251,9 +247,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/CCAPI_v2.80_Rev10.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/CCAPI_v2.80_Rev10.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -262,9 +257,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/ComgenieAwesomeFilemanager355.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/ComgenieAwesomeFilemanager355.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -273,9 +267,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/ComgenieAwesomeFilemanager421.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/ComgenieAwesomeFilemanager421.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -284,9 +277,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/ComgenieAwesomeFilemanager.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/ComgenieAwesomeFilemanager.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -295,9 +287,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/IRISMAN_4.90.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/IRISMAN_4.90.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -317,9 +308,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/ManaGunZ_v1.41.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/ManaGunZ_v1.41.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -328,9 +318,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/ManaGunZ_FileManager_v1.41.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/ManaGunZ_FileManager_v1.41.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -339,9 +328,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/movianM7-7.0.231-playstation3.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/movianM7-7.0.231-playstation3.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -350,9 +338,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/multiMAN_04.85.01_BASE_(20191010).pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/multiMAN_04.85.01_BASE_(20191010).pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -361,9 +348,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/pkgi-ps3.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/pkgi-ps3.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -383,9 +369,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/reActPSN_v3.20+.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/reActPSN_v3.20+.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -394,9 +379,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/REBUG_TOOLBOX_02.03.06.MULTI.16.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/REBUG_TOOLBOX_02.03.06.MULTI.16.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -405,9 +389,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/SEN_Enabler_v6.2.7_[CEX-DEX]_[4.87].pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/SEN_Enabler_v6.2.7_[CEX-DEX]_[4.87].pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -416,9 +399,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/Ultimate_Toolbox_v2.03_FULL_version.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/Ultimate_Toolbox_v2.03_FULL_version.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -427,9 +409,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/hb/Unlock_HDD_Space.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/hb/Unlock_HDD_Space.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -626,9 +607,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/3.55/PS3-CFW-3.55-DEX-DOWNGRADER_PS3UPDAT.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/3.55/PS3-CFW-3.55-DEX-DOWNGRADER_PS3UPDAT.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -637,9 +617,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/3.55/Cobra%203.55%20CFW/PS3UPDAT.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/3.55/Cobra%203.55%20CFW/PS3UPDAT.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -648,9 +627,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/3.55/GeoHot%203.55%20CFW/PS3UPDAT.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/3.55/GeoHot%203.55%20CFW/PS3UPDAT.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -659,9 +637,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/3.55/Kmeaw%203.55%20CFW/PS3UPDAT.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/3.55/Kmeaw%203.55%20CFW/PS3UPDAT.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -670,9 +647,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/3.55/MiralaTijera%203.55%20CFW/PS3UPDAT.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/3.55/MiralaTijera%203.55%20CFW/PS3UPDAT.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -681,9 +657,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/3.55/OTHEROS++%20COLD-BOOT%203.55%20CFW/PS3UPDAT.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/3.55/OTHEROS++%20COLD-BOOT%203.55%20CFW/PS3UPDAT.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -692,9 +667,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/3.55/OTHEROS++%20SPECIAL%203.55%20CFW/PS3UPDAT.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/3.55/OTHEROS++%20SPECIAL%203.55%20CFW/PS3UPDAT.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -703,9 +677,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/3.55/PS3ITA%203.55%20CFW%20v1.1/PS3UPDAT.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/3.55/PS3ITA%203.55%20CFW%20v1.1/PS3UPDAT.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -714,9 +687,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/3.55/PS3ULTIMATE%203.55%20CFW/PS3UPDAT.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/3.55/PS3ULTIMATE%203.55%20CFW/PS3UPDAT.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -725,9 +697,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/3.55/REBUG%20REX%20EDITION%203.55.4%20CFW/PS3UPDAT.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/3.55/REBUG%20REX%20EDITION%203.55.4%20CFW/PS3UPDAT.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -736,9 +707,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/3.55/Rogero%20v3.7%203.55%20CFW/PS3UPDAT.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/3.55/Rogero%20v3.7%203.55%20CFW/PS3UPDAT.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -747,9 +717,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/3.55/Waninkoko%203.55%20CFW%20v2/PS3UPDAT.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/3.55/Waninkoko%203.55%20CFW%20v2/PS3UPDAT.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -758,9 +727,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/3.55/Wutangrza%203.55%20CFW/PS3UPDAT.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/3.55/Wutangrza%203.55%20CFW/PS3UPDAT.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -773,9 +741,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/4.84/REBUG%20D-REX%20EDITION%204.84.2%20CFW.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/4.84/REBUG%20D-REX%20EDITION%204.84.2%20CFW.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -784,9 +751,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/4.84/REBUG%20REX%20EDITION%204.84.2%20CFW.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/4.84/REBUG%20REX%20EDITION%204.84.2%20CFW.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -795,9 +761,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/4.90/CFW%204.90%20Evilnat%20Cobra%208.4%20[CEX].rar") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/4.90/CFW%204.90%20Evilnat%20Cobra%208.4%20[CEX].rar") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -806,9 +771,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/4.90/CFW%204.90%20Evilnat%20Cobra%208.4%20[DEX].rar") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/4.90/CFW%204.90%20Evilnat%20Cobra%208.4%20[DEX].rar") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -817,9 +781,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/4.92/CFW%204.92%20Evilnat%20Cobra%208.5%20%5BPEX%5D.rar") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/4.92/CFW%204.92%20Evilnat%20Cobra%208.5%20%5BPEX%5D.rar") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -828,9 +791,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/4.92/CFW%204.92%20Evilnat%20Cobra%208.5%20%5BPEX%5D%20%5BnoBD%5D.rar") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/4.92/CFW%204.92%20Evilnat%20Cobra%208.5%20%5BPEX%5D%20%5BnoBD%5D.rar") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -839,9 +801,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/4.92/CFW%204.92%20Evilnat%20Cobra%208.5%20%5BPEX%5D%20%5BnoBD%2BnoBT%5D.rar") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/4.92/CFW%204.92%20Evilnat%20Cobra%208.5%20%5BPEX%5D%20%5BnoBD%2BnoBT%5D.rar") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -850,9 +811,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/4.92/CFW%204.92%20Evilnat%20Cobra%208.5%20%5BPEX%5D%20%5BnoBT%5D.rar") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/4.92/CFW%204.92%20Evilnat%20Cobra%208.5%20%5BPEX%5D%20%5BnoBT%5D.rar") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -861,9 +821,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/cfw/4.92/CFW%204.92%20Evilnat%20Cobra%208.5%20%5BPEX%5D%20%5BOC%5D.rar") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/cfw/4.92/CFW%204.92%20Evilnat%20Cobra%208.5%20%5BPEX%5D%20%5BOC%5D.rar") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -878,9 +837,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/ofw/1.02/PS3UPDAT.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/ofw/1.02/PS3UPDAT.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -889,9 +847,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/ofw/3.15/PS3UPDAT.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/ofw/3.15/PS3UPDAT.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -900,9 +857,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/ofw/3.55/PS3UPDAT.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/ofw/3.55/PS3UPDAT.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -911,9 +867,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/fw/ofw/4.92/PS3UPDAT.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/fw/ofw/4.92/PS3UPDAT.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -928,9 +883,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/emu/RetroArch_Psx-Place_Community_Edition_unofficial_beta-20220315.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/emu/RetroArch_Psx-Place_Community_Edition_unofficial_beta-20220315.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -941,9 +895,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/DKEY.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/DKEY.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -952,9 +905,8 @@ public partial class PS3Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps3/KEY.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps3/KEY.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }

@@ -110,9 +110,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/ex/PS4-4.05-Kernel-Exploit-master.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/ex/PS4-4.05-Kernel-Exploit-master.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -132,9 +131,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/ex/PS4-5.05-Kernel-Exploit-master.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/ex/PS4-5.05-Kernel-Exploit-master.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -154,9 +152,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/ex/ps4jb-6.72-master.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/ex/ps4jb-6.72-master.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -176,9 +173,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/ex/ps4jb-7.55-2.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/ex/ps4jb-7.55-2.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -187,9 +183,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/ex/mira-7.55.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/ex/mira-7.55.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -198,9 +193,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/ex/exfathax.img") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/ex/exfathax.img") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -231,9 +225,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/ex/pOOBs4-main.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/ex/pOOBs4-main.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -253,9 +246,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/ex/pOOBs4-main.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/ex/pOOBs4-main.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -285,9 +277,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/Brew_V1.00.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/Brew_V1.00.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -296,9 +287,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/ezRemote_Client_v1.37.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/ezRemote_Client_v1.37.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -307,9 +297,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/FPKGi_v0.87.7.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/FPKGi_v0.87.7.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -318,9 +307,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/FTPC00001_V1.0.8.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/FTPC00001_V1.0.8.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -329,9 +317,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/ex/goldhen_v2.4b18.7.bin") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/ex/goldhen_v2.4b18.7.bin") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -340,9 +327,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/GoldHENCheatsManager_V1.1.4.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/GoldHENCheatsManager_V1.1.4.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -351,9 +337,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/LogMeInHamachi_V0.2.3.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/LogMeInHamachi_V0.2.3.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -362,9 +347,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/Store-R2.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/Store-R2.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -373,9 +357,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/IconMask_V1.16.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/IconMask_V1.16.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -384,9 +367,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/ItemzflowGameManager_v1.06.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/ItemzflowGameManager_v1.06.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -395,9 +377,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/NoBD_Toolkit_v2.04.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/NoBD_Toolkit_v2.04.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -406,9 +387,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/PayloadGuest_V0.98.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/PayloadGuest_V0.98.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -428,9 +408,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/PKGi_V1.00.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/PKGi_V1.00.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -439,9 +418,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/Cheats_Manager_v1.2.2.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/Cheats_Manager_v1.2.2.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -450,9 +428,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/PS4Player_V1.08.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/PS4Player_V1.08.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -461,9 +438,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/PS4Player3D_V1.01.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/PS4Player3D_V1.01.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -472,9 +448,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/PS4TOOLSET_V2.20.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/PS4TOOLSET_V2.20.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -483,9 +458,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/PS4-Xplorer2.0_V2.04.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/PS4-Xplorer2.0_V2.04.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -494,9 +468,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/RemotePKGInstaller_V1.02.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/RemotePKGInstaller_V1.02.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -505,9 +478,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/SMBC00001_V1.10.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/SMBC00001_V1.10.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -516,9 +488,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/hb/WDVC00001_V1.04.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/hb/WDVC00001_V1.04.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -531,9 +502,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/fw/recovery/5.05/PS4UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/fw/recovery/5.05/PS4UPDATE.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -542,9 +512,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/fw/recovery/6.72/PS4UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/fw/recovery/6.72/PS4UPDATE.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -553,9 +522,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/fw/recovery/9.00/PS4UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/fw/recovery/9.00/PS4UPDATE.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -564,9 +532,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/fw/recovery/11.00/PS4UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/fw/recovery/11.00/PS4UPDATE.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -575,9 +542,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/fw/system/5.05/PS4UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/fw/system/5.05/PS4UPDATE.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -586,9 +552,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/fw/system/6.72/PS4UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/fw/system/6.72/PS4UPDATE.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -597,9 +562,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/fw/system/9.00/PS4UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/fw/system/9.00/PS4UPDATE.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -608,9 +572,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/fw/system/11.00/PS4UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/fw/system/11.00/PS4UPDATE.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -619,9 +582,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/fw/system/12.50/PS4UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/fw/system/12.50/PS4UPDATE.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -630,9 +592,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/fw/recovery/12.50/PS4UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/fw/recovery/12.50/PS4UPDATE.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -641,9 +602,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/fw/system/12.52/PS4UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/fw/system/12.52/PS4UPDATE.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -652,9 +612,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/fw/recovery/12.52/PS4UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/fw/recovery/12.52/PS4UPDATE.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -663,9 +622,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/fw/system/13.00/PS4UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/fw/system/13.00/PS4UPDATE.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -674,9 +632,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/fw/recovery/13.00/PS4UPDATE.PUP") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/fw/recovery/13.00/PS4UPDATE.PUP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -689,9 +646,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/other/ps4-dumper-4.05.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/other/ps4-dumper-4.05.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -700,9 +656,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/other/ps4-dumper-4.55.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/other/ps4-dumper-4.55.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -711,9 +666,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/other/ps4-dumper-5.05.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/other/ps4-dumper-5.05.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -722,9 +676,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/other/SATURN-FPKG_v1.1.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/other/SATURN-FPKG_v1.1.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -737,9 +690,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/emu/MEDNAFEN_V1.00.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/emu/MEDNAFEN_V1.00.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -748,9 +700,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/emu/mGBA_V1.00.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/emu/mGBA_V1.00.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -759,9 +710,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/emu/PCSX00002_V1.00.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/emu/PCSX00002_V1.00.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -770,9 +720,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/emu/RetroArch_PS4_r4.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/emu/RetroArch_PS4_r4.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -781,9 +730,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/emu/Cores_Installer_r4.1.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/emu/Cores_Installer_r4.1.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -792,9 +740,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/emu/SNESSTATION_V1.00.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/emu/SNESSTATION_V1.00.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -803,9 +750,8 @@ public partial class PS4Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps4/emu/Yabause_V1.00.pkg") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps4/emu/Yabause_V1.00.pkg") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }

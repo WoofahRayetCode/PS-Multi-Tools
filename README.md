@@ -15,7 +15,7 @@ Following packages are required to run PS Multi Tools including all tools :
 > The Windows tools package includes the OpenSSL 1.1.1w runtime DLLs (`libcrypto-1_1-x64.dll` and `libssl-1_1-x64.dll`) required by the affected utilities. They are bundled in `Tools/Windows` so a fresh Windows installation does not fail because these dependencies are missing. The corresponding OpenSSL license is included alongside them.
 
 - Windows
-  - [.NET 9.0 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.23-windows-x64-installer)
+  - [.NET 9.0 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
 - Debian/Mint/Ubuntu/...
   - ```sudo apt-get install dotnet-runtime-9.0 curl gpg wget libice6 libsm6 libx11-6 libfontconfig1 xorriso libusb-1.0-0 wine winetricks ufw```
 - Arch
@@ -41,6 +41,29 @@ Following packages are required to run PS Multi Tools including all tools :
 > - ```libusb``` / ```libusb1``` / ```libusb-1.0-0``` if you don't want to use the PS2 Memory Card Manager
 > - ```wine, wine-gecko, wine-mono & winetricks``` if you don't want to create PKG files
 > - ```ufw``` if you don't want to send PKG files from your PC
+
+## Download server configuration
+
+Some bundled menu downloads require a separately hosted file server. No server is configured by default.
+Set **Download server URL** in Settings to the HTTPS base URL provided by your server operator.
+The server must contain the console-specific paths used by the menu, such as `ps1/` and `ps2/`.
+The value is saved as `BaseUrl` in the `[Downloads]` section of `psmt-config.ini`.
+Leaving it blank shows a configuration message for those downloads; direct links to public project releases continue to work.
+HTTPS downloads use normal certificate validation. Downloads that fail or are canceled preserve any existing file at the destination.
+
+## Building and testing
+
+Use .NET SDK 9.0.200 or newer to open the `.slnx` solution. The app and regression tests target .NET 8 and .NET 9;
+install both runtimes to run all test targets.
+
+```sh
+dotnet restore PSMultiTools.slnx
+dotnet build PSMultiTools.slnx --configuration Release --no-restore
+dotnet test PSMultiTools.Tests/PSMultiTools.Tests.csproj --configuration Release --no-build --no-restore
+```
+
+The regression suite tests the shared services without starting the desktop app or connecting to a console.
+CI runs the build and tests on Windows.
 
 ## Screenshots
 <p align="center">

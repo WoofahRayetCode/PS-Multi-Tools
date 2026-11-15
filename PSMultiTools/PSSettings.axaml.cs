@@ -2,6 +2,9 @@ using Avalonia.Controls;
 using Avalonia.Interactivity;
 using IniParser;
 using IniParser.Model;
+using MsBox.Avalonia;
+using MsBox.Avalonia.Enums;
+using PSMultiTools.Classes;
 using System;
 using System.IO;
 
@@ -31,6 +34,8 @@ public partial class PSSettings : Window
                 {
                     PSMTConfigParser = new FileIniDataParser();
                     PSMTConfigData = PSMTConfigParser.ReadFile(Path.Combine(Environment.CurrentDirectory, "psmt-config.ini"));
+
+                    DownloadServerUrlTextBox.Text = PSMTConfigData["Downloads"]["BaseUrl"] ?? "";
 
                     // General
                     if (!string.IsNullOrEmpty(PSMTConfigData["General"]["AutoLibraryMusic"]))
@@ -158,7 +163,7 @@ public partial class PSSettings : Window
             else
             {
                 // Create new config
-                File.Create(Path.Combine(Environment.CurrentDirectory, "psmt-config.ini"));
+                File.WriteAllText(Path.Combine(Environment.CurrentDirectory, "psmt-config.ini"), "");
                 PSMTConfigParser = new FileIniDataParser();
                 PSMTConfigData = PSMTConfigParser.ReadFile(Path.Combine(Environment.CurrentDirectory, "psmt-config.ini"));
             }
@@ -166,13 +171,29 @@ public partial class PSSettings : Window
         catch (Exception ex) { Console.WriteLine(ex.Message); }
     }
 
-    private void PSSettings_Closing(object? sender, WindowClosingEventArgs e)
+    private async void PSSettings_Closing(object? sender, WindowClosingEventArgs e)
     {
+        string downloadServer = DownloadServerUrlTextBox.Text?.Trim() ?? "";
+        if (!string.IsNullOrEmpty(downloadServer))
+        {
+            try { DownloadCatalog.Resolve(downloadServer, "validation"); }
+            catch (ArgumentException ex)
+            {
+                e.Cancel = true;
+                var box = MessageBoxManager.GetMessageBoxStandard("Invalid download server", ex.Message,
+                    ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
+                await box.ShowWindowDialogAsync(this);
+                return;
+            }
+        }
+
         // Save on close
         if (PSMTConfigData != null && PSMTConfigParser != null)
         {
             try
             {
+                PSMTConfigData["Downloads"]["BaseUrl"] = downloadServer;
+
                 // General
                 if (LibraryMusicCheckBox.IsChecked == true)
                 {

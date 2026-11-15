@@ -29,9 +29,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/Adrenaline-7.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/Adrenaline-7.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -40,9 +39,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/AdrenalineBubbleManager-6.19.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/AdrenalineBubbleManager-6.19.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -73,9 +71,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/AdrenalineStates.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/AdrenalineStates.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -84,9 +81,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/apollo-vita-1.2.4.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/apollo-vita-1.2.4.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -106,9 +102,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/appdbtool.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/appdbtool.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -117,9 +112,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/download_enabler.suprx") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/download_enabler.suprx") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -139,9 +133,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/ElevenMPV-A-7.10.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/ElevenMPV-A-7.10.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -161,9 +154,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/fontInstaller-1.0.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/fontInstaller-1.0.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -183,9 +175,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/fontRedirect.suprx") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/fontRedirect.suprx") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -194,9 +185,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/ftpclient-1.54.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/ftpclient-1.54.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -216,9 +206,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/iTLS-Enso-3.2.1.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/iTLS-Enso-3.2.1.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -238,9 +227,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/MediaImporter-0.91.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/MediaImporter-0.91.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -260,9 +248,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/moonlight-0.9.2.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/moonlight-0.9.2.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -282,9 +269,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/Multidownload-Vita-1.0.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/Multidownload-Vita-1.0.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -304,9 +290,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/MVPLAYER0-1.3.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/MVPLAYER0-1.3.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -326,9 +311,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/netcheck_bypass.suprx") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/netcheck_bypass.suprx") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -348,9 +332,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/NetStream-2.04.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/NetStream-2.04.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -370,9 +353,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/Parental_Control_Bypass.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/Parental_Control_Bypass.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -381,9 +363,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/pkgj-0.57.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/pkgj-0.57.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -403,9 +384,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/pngshot.suprx") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/pngshot.suprx") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -425,9 +405,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/RegistryEditor-1.0.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/RegistryEditor-1.0.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -436,9 +415,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/RetroFlow_v6.0.0.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/RetroFlow_v6.0.0.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -447,9 +425,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/RetroFlow_Adrenaline_Launcher_v3.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/RetroFlow_Adrenaline_Launcher_v3.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -480,9 +457,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/smbclient-1.04.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/smbclient-1.04.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -502,9 +478,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/USBDisable.suprx") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/USBDisable.suprx") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -524,9 +499,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/UserAgentSpoofer.suprx") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/UserAgentSpoofer.suprx") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -546,9 +520,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/VITAlbum-1.40.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/VITAlbum-1.40.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -568,9 +541,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/VitaMediaPlayer-1.01.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/VitaMediaPlayer-1.01.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -590,9 +562,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/VitaShell-2.02.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/VitaShell-2.02.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -612,9 +583,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/webdavclient-1.02.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/webdavclient-1.02.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -634,9 +604,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/trophies_fixer-1.1.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/trophies_fixer-1.1.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -656,9 +625,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/BlasphemousVita.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/BlasphemousVita.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -667,9 +635,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/Cuphead.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/Cuphead.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -678,9 +645,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/GTACTW.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/GTACTW.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -689,9 +655,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/nonpdrm.skprx") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/nonpdrm.skprx") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -711,9 +676,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/reF00D.skprx") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/reF00D.skprx") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -733,9 +697,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/hb/SonicMania.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/hb/SonicMania.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -748,9 +711,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/fw/OFW3.65.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/fw/OFW3.65.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -763,9 +725,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/emu/DaedalusX64.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/emu/DaedalusX64.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -785,9 +746,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/emu/Flycast-1.1.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/emu/Flycast-1.1.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -807,9 +767,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/emu/mGBA-0.10.1-vita.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/emu/mGBA-0.10.1-vita.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -818,9 +777,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/emu/RetroArch.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/emu/RetroArch.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -829,9 +787,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/emu/RetroArch_data.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/emu/RetroArch_data.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -840,9 +797,8 @@ public partial class PSVMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/vita/emu/Snes9xVITA.vpk") == false)
+        if (await NewDownloader.CreateCatalogDownload("vita/emu/Snes9xVITA.vpk") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }

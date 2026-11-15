@@ -12,6 +12,7 @@ using System.Linq;
 using System.Net;
 using System.Net.Sockets;
 using System.Text.RegularExpressions;
+using System.Threading.Tasks;
 
 namespace PSMultiTools.PS5.Tools;
 
@@ -328,6 +329,9 @@ public partial class PS5Sender : Window
 
     private async void SenderWorker_RunWorkerCompleted(object? sender, RunWorkerCompletedEventArgs e)
     {
+        if (await HandleSendFailureAsync(e))
+            return;
+
         SendStatusTextBlock.Text = "Status:";
         SendProgressBar.Value = 0;
 
@@ -436,6 +440,9 @@ public partial class PS5Sender : Window
 
     private async void DefaultSenderWorker_RunWorkerCompleted(object? sender, RunWorkerCompletedEventArgs e)
     {
+        if (await HandleSendFailureAsync(e))
+            return;
+
         if (Dispatcher.UIThread.CheckAccess() == false)
         {
             await Dispatcher.UIThread.InvokeAsync(async () =>
@@ -461,6 +468,31 @@ public partial class PS5Sender : Window
             var box = MessageBoxManager.GetMessageBoxStandard("Success", "Successfully sent!", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Info);
             await box.ShowWindowAsync();
         }
+    }
+
+    private async Task<bool> HandleSendFailureAsync(RunWorkerCompletedEventArgs e)
+    {
+        if (e.Error is null && !e.Cancelled)
+            return false;
+
+        Dispatcher.UIThread.Invoke(() =>
+        {
+            SendConfigButton.IsEnabled = true;
+            SendButton.IsEnabled = true;
+            SendISOButton.IsEnabled = true;
+            BrowseButton.IsEnabled = true;
+            BrowseISOButton.IsEnabled = true;
+            SendProgressBar.Value = 0;
+            SendStatusTextBlock.Text = e.Cancelled ? "Send canceled" : "Send failed";
+        });
+
+        if (e.Error is not null)
+        {
+            var box = MessageBoxManager.GetMessageBoxStandard("Send failed", e.Error.Message,
+                ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
+            await box.ShowWindowAsync();
+        }
+        return true;
     }
 
     private void PortTextBox_TextInput(object? sender, TextInputEventArgs e)

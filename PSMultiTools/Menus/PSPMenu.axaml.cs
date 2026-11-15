@@ -22,9 +22,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/hb/alphabase-3.6.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/hb/alphabase-3.6.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -33,9 +32,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/hb/beatbox-1.6.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/hb/beatbox-1.6.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -44,9 +42,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/hb/bookr-8.2.0.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/hb/bookr-8.2.0.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -55,9 +52,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/hb/Cex2DexConverter-1.1.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/hb/Cex2DexConverter-1.1.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -66,9 +62,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/hb/CMFileManager-PSP.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/hb/CMFileManager-PSP.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -77,9 +72,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/hb/CMFileManager-PSP-GO-M2.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/hb/CMFileManager-PSP-GO-M2.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -88,9 +82,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/hb/cyanogenpsp-6.1Final.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/hb/cyanogenpsp-6.1Final.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -99,9 +92,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/hb/flashlightpsp.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/hb/flashlightpsp.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -110,9 +102,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/hb/PSP_IDPS_Dumper_v0.9.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/hb/PSP_IDPS_Dumper_v0.9.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -121,9 +112,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/hb/paintlitepsp-0.3.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/hb/paintlitepsp-0.3.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -132,9 +122,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/hb/prxdecrypter-2.7a.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/hb/prxdecrypter-2.7a.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -143,9 +132,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/hb/pspident-0.75.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/hb/pspident-0.75.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -154,9 +142,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/hb/qwikmovepsp-v2.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/hb/qwikmovepsp-v2.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -165,9 +152,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/hb/rebootpsp.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/hb/rebootpsp.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -176,9 +162,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/hb/shutdownpsp.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/hb/shutdownpsp.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -187,9 +172,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/hb/wifihack-2.1.rar") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/hb/wifihack-2.1.rar") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -202,9 +186,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/emu/RetroArch-1.15.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/emu/RetroArch-1.15.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -217,9 +200,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/fw/100.PBP") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/fw/100.PBP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -228,9 +210,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/fw/360.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/fw/360.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -239,9 +220,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/fw/360.PSAR") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/fw/360.PSAR") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -250,9 +230,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/fw/570go.PSAR") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/fw/570go.PSAR") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -261,9 +240,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/fw/661.PBP") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/fw/661.PBP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -272,9 +250,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/fw/661go.PBP") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/fw/661go.PBP") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -287,9 +264,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/tools/isopbpconverter0.1.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/tools/isopbpconverter0.1.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -298,9 +274,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/tools/pbpunpackerrea-1.2.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/tools/pbpunpackerrea-1.2.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -309,9 +284,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/tools/pbpviewerlma-0.1.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/tools/pbpviewerlma-0.1.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -320,9 +294,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/tools/pspdisp0.6.1.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/tools/pspdisp0.6.1.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -331,9 +304,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/tools/rcomage-1.1.1.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/tools/rcomage-1.1.1.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -342,9 +314,8 @@ public partial class PSPMenu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/psp/tools/remotejoylite-20a.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("psp/tools/remotejoylite-20a.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }

@@ -1,4 +1,5 @@
 using Avalonia.Controls;
+using PSMultiTools.Classes;
 using Avalonia.VisualTree;
 using FluentFTP;
 using Microsoft.Data.Sqlite;
@@ -581,23 +582,9 @@ public partial class PS5YT2JBToolbox : Window
 
             try
             {
-                if (File.Exists(Path.Combine(Environment.CurrentDirectory, "Cache", "download0.dat")))
-                    File.Delete(Path.Combine(Environment.CurrentDirectory, "Cache", "download0.dat"));
-            }
-            catch (Exception ex) { LogTextBox.Text += $"Error while deleting {Path.Combine(Environment.CurrentDirectory, "Cache", "download0.dat")}!\n{ex.Message}\nTask stopped."; return; }
-
-            try
-            {
                 // Download download0.dat file (v1.3)
-                using (var http = new HttpClient())
-                using (var response = await http.GetAsync("http://X.X.X.X/ps5/hb/download0.dat", HttpCompletionOption.ResponseHeadersRead, default))
-                {
-                    response.EnsureSuccessStatusCode();
-
-                    using var sourceStream = await response.Content.ReadAsStreamAsync(default);
-                    using var destinationStream = File.Create(Path.Combine(Environment.CurrentDirectory, "Cache", "download0.dat"));
-                    await sourceStream.CopyToAsync(destinationStream, 81920, default);
-                }
+                await DownloadService.Shared.DownloadAsync(Utils.GetCatalogDownloadUri("ps5/hb/download0.dat"),
+                    Path.Combine(Environment.CurrentDirectory, "Cache", "download0.dat"));
             }
             catch (Exception ex) { LogTextBox.Text += $"Error while downloading download0.dat !\n{ex.Message}\nTask stopped."; return; }
 
@@ -759,7 +746,7 @@ public partial class PS5YT2JBToolbox : Window
 
                 try
                 {
-                    string YTPKGURL = "http://X.X.X.X/ps5/hb/UP4381-PPSA01650_00-YOUTUBESIEA00000.pkg";
+                    string YTPKGURL = Utils.GetCatalogDownloadUri("ps5/hb/UP4381-PPSA01650_00-YOUTUBESIEA00000.pkg").AbsoluteUri;
                     using var NewHttpClient = new HttpClient { Timeout = TimeSpan.FromMinutes(10) };
                     var PS5RequestURL = $"http://{PS5IPTextBox.Text}:12800/upload";
                     var Boundary = "----DirectPackageInstallerBoundary";

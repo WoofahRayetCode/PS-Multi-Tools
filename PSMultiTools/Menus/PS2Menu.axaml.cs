@@ -70,9 +70,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/CheatDevicePS2-v1.7.5.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/CheatDevicePS2-v1.7.5.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -81,9 +80,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/FSCK-tool-c7679407.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/FSCK-tool-c7679407.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -92,9 +90,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/gsm037.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/gsm037.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -103,9 +100,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/HDDChecker-c7679407.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/HDDChecker-c7679407.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -114,9 +110,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/HDLGameInstaller-6e8d52aa.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/HDLGameInstaller-6e8d52aa.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -125,9 +120,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/KELFBinder.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/KELFBinder.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -136,9 +130,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/MFU-Packed.elf") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/MFU-Packed.elf") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -147,9 +140,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/MechaPwn_pck_3.0rc4.elf") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/MechaPwn_pck_3.0rc4.elf") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -158,9 +150,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/OPNPS2LD-LANGUAGES-AND-FONTS-v1.1.0.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/OPNPS2LD-LANGUAGES-AND-FONTS-v1.1.0.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -169,9 +160,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/OPNPS2LD-LANGS-v1.2.0-Beta-1987-1c5bc79.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/OPNPS2LD-LANGS-v1.2.0-Beta-1987-1c5bc79.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -180,9 +170,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/OPNPS2LD-v1.2.0-Beta-1987-1c5bc79.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/OPNPS2LD-v1.2.0-Beta-1987-1c5bc79.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -191,9 +180,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/OPNPS2LD-VARIANTS-v1.2.0-Beta-1987-1c5bc79.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/OPNPS2LD-VARIANTS-v1.2.0-Beta-1987-1c5bc79.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -202,9 +190,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/OPNPS2LD-v1.1.0.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/OPNPS2LD-v1.1.0.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -213,9 +200,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/OPNPS2LD-VARIANTS-v1.1.0.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/OPNPS2LD-VARIANTS-v1.1.0.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -224,9 +210,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/OPL-Launcher-latest.elf") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/OPL-Launcher-latest.elf") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -235,9 +220,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/OPL-Launcher.elf") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/OPL-Launcher.elf") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -246,9 +230,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/OPL-Launcher.kelf") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/OPL-Launcher.kelf") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -257,9 +240,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/PS2BBL.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/PS2BBL.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -268,9 +250,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/PS2Ident-9032110d-PS2TOOL.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/PS2Ident-9032110d-PS2TOOL.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -279,9 +260,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/SMS.Version.2.9.Rev.4.elf.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/SMS.Version.2.9.Rev.4.elf.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -290,9 +270,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/VTSPS2-HBDL.elf") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/VTSPS2-HBDL.elf") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -301,9 +280,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/hb/wLaunchELF-073dd41.ELF") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/hb/wLaunchELF-073dd41.ELF") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -316,9 +294,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/emu/daedalusps2.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/emu/daedalusps2.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -327,9 +304,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/emu/fceu-packed.v0.3.3.elf") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/emu/fceu-packed.v0.3.3.elf") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -338,9 +314,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/emu/fceu-packed.v0.3.3.cdvdsupport.elf") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/emu/fceu-packed.v0.3.3.cdvdsupport.elf") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -349,9 +324,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/emu/GBA_PS2_(v1.45.5_rev3)_NTSC.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/emu/GBA_PS2_(v1.45.5_rev3)_NTSC.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -360,9 +334,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/emu/GBA_PS2_(v1.45.5_rev3)_PAL.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/emu/GBA_PS2_(v1.45.5_rev3)_PAL.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -371,9 +344,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/emu/RetroArch_elf.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/emu/RetroArch_elf.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -382,9 +354,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/emu/snes_station_emu-v024S-2016-09-06.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/emu/snes_station_emu-v024S-2016-09-06.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -397,9 +368,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/tools/Bmp2Icon_v0.2.7z") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/tools/Bmp2Icon_v0.2.7z") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -408,9 +378,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/tools/codeseek.rar") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/tools/codeseek.rar") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -419,9 +388,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/tools/DiscPatcher3.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/tools/DiscPatcher3.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -430,9 +398,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/tools/elf_extract_100.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/tools/elf_extract_100.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -441,9 +408,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/tools/ESR_Disc_Patcher_GUI_v0.24a.rar") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/tools/ESR_Disc_Patcher_GUI_v0.24a.rar") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -452,9 +418,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/tools/guiformat.exe") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/tools/guiformat.exe") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }
@@ -463,9 +428,8 @@ public partial class PS2Menu : UserControl
     {
         var NewDownloader = new Downloader() { ShowActivated = true };
         NewDownloader.Show();
-        if (await NewDownloader.CreateNewDownload("http://X.X.X.X/ps2/tools/mastercode_finder_211.zip") == false)
+        if (await NewDownloader.CreateCatalogDownload("ps2/tools/mastercode_finder_211.zip") == false)
         {
-            Utils.ShowDownloadErrorMessage();
             NewDownloader.Close();
         }
     }

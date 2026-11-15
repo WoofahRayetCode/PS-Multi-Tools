@@ -147,11 +147,7 @@ public partial class PS5GamePatches : Window
                     NewDownloader.Show();
                     if (await NewDownloader.CreateNewDownload(SelectedItemAsQueueItem.DownloadURL!, FileSize: SelectedItemAsQueueItem.PKGSize!) == false)
                     {
-                        var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-                        await box.ShowWindowAsync();
-
                         NewDownloader.Close();
-                        SelectedItemAsQueueItem.DownloadState = "Download failed";
                     }
                 }
             }
@@ -165,11 +161,7 @@ public partial class PS5GamePatches : Window
                 NewDownloader.Show();
                 if (await NewDownloader.CreateNewDownload(SelectedItemAsQueueItem.DownloadURL!, FileSize: SelectedItemAsQueueItem.PKGSize!) == false)
                 {
-                    var box = MessageBoxManager.GetMessageBoxStandard("Error", "Could not download the selected file.", ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
-                    await box.ShowWindowAsync();
-
                     NewDownloader.Close();
-                    SelectedItemAsQueueItem.DownloadState = "Download failed";
                 }
             }
         }

@@ -4,7 +4,7 @@
 		xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
 		mc:Ignorable="d" d:DesignWidth="1000" d:DesignHeight="350"
 		x:Class="PSMultiTools.PSSettings"
-		Title="PS Multi Tools Settings" Height="350" Width="1000" CanResize="False" CanMinimize="True" RequestedThemeVariant="Dark" WindowStartupLocation="CenterScreen">
+		Title="PS Multi Tools Settings" Height="410" Width="1000" CanResize="False" CanMinimize="True" RequestedThemeVariant="Dark" WindowStartupLocation="CenterScreen">
 	<Grid>
 		<TextBlock FontFamily="Calibri" FontSize="16" Text="Set PS5 Console IP / FTP Port / Payload Port" Margin="10,10,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" FontWeight="Bold"/>
 		<TextBlock FontFamily="Calibri" FontSize="14" Text="IP Address :" Margin="22,45,0,0" HorizontalAlignment="Left" VerticalAlignment="Top"/>
@@ -33,5 +33,7 @@
 
 		<TextBlock FontFamily="Calibri" FontSize="16" Text="General" Margin="670,250,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" FontWeight="Bold"/>
 		<CheckBox x:Name="LibraryMusicCheckBox" HorizontalAlignment="Left" Margin="670,280,0,0" VerticalAlignment="Top" Width="227" FontFamily="Calibri" Content="Automatically play library music"/>
+		<TextBlock Text="Download server URL:" Margin="10,342,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" FontSize="14"/>
+		<TextBox x:Name="DownloadServerUrlTextBox" Margin="165,335,15,0" VerticalAlignment="Top" Watermark="HTTPS server address (optional)"/>
 	</Grid>
 </Window>

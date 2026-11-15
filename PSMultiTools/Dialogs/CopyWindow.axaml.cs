@@ -117,7 +117,7 @@ public partial class CopyWindow : Window
                         if (FileToCopy.GameFolderPath != null)
                         {
                             var BackupName = new DirectoryInfo(FileToCopy.GameFolderPath);
-                            CopyDirectory(FileToCopy.GameFolderPath, BackupDestinationPath + BackupName.Name);
+                            CopyDirectory(FileToCopy.GameFolderPath, Path.Combine(BackupDestinationPath, BackupName.Name));
                             CopyWorker.ReportProgress(+1);
                         }
                     }
@@ -134,8 +134,7 @@ public partial class CopyWindow : Window
             else if (Args.IsBackupDirectory)
             {
                 var BackupName = new DirectoryInfo(BackupPath);
-                Directory.CreateDirectory(BackupDestinationPath + BackupName.Name);
-                CopyDirectory(BackupPath, BackupDestinationPath + BackupName.Name);
+                CopyDirectory(BackupPath, Path.Combine(BackupDestinationPath, BackupName.Name));
             }
             else
             {
@@ -173,6 +172,22 @@ public partial class CopyWindow : Window
 
     private async void CopyWorker_RunWorkerCompleted(object? sender, RunWorkerCompletedEventArgs e)
     {
+        if (e.Error is not null)
+        {
+            var errorBox = MessageBoxManager.GetMessageBoxStandard("Copy failed",
+                "Could not finish copying the selected backup(s)." + Environment.NewLine + e.Error.Message,
+                ButtonEnum.Ok, MsBox.Avalonia.Enums.Icon.Error);
+            await errorBox.ShowWindowDialogAsync(this);
+            Close(false);
+            return;
+        }
+
+        if (e.Cancelled)
+        {
+            Close(false);
+            return;
+        }
+
         if (MultipleFileList.Count > 1)
         {
             var box = MessageBoxManager.GetMessageBoxStandard("Done", "All selected backups copied with success!" + Environment.NewLine + "Do you want to open the destination folder?", ButtonEnum.YesNo);
@@ -241,7 +256,7 @@ public partial class CopyWindow : Window
     public void CopyFile(string sourceFile, string destinationFile)
     {
         var FI = new FileInfo(sourceFile);
-        File.Copy(sourceFile, destinationFile + FI.Name, true);
+        File.Copy(sourceFile, Path.Combine(destinationFile, FI.Name), true);
         if (MultipleFileList.Count > 1)
         {
             CopyWorker.ReportProgress(0, new Structures.CopyItem() { FileName = FI.Name });
