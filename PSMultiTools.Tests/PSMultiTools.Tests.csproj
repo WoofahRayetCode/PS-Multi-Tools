@@ -16,6 +16,7 @@
   </ItemGroup>
   <!-- Exercise production services without loading the desktop app or its native CEF runtime. -->
   <ItemGroup>
+    <Compile Include="../PSMultiTools/Classes/ToolProcess.cs" Link="Production/ToolProcess.cs" />
     <Compile Include="../PSMultiTools/Classes/DownloadService.cs" Link="Production/DownloadService.cs" />
     <Compile Include="../PSMultiTools/Classes/DownloadCatalog.cs" Link="Production/DownloadCatalog.cs" />
     <Compile Include="../PSMultiTools/Classes/StartupFile.cs" Link="Production/StartupFile.cs" />
