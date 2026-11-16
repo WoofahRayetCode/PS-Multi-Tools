@@ -7,6 +7,8 @@
 		Title="PS Multi Tools - Home" Height="350" Width="1000" CanResize="False" WindowStartupLocation="CenterScreen" RequestedThemeVariant="Dark">
 
 	<Grid>
+        <Button Content="PS3 System Monitor" HorizontalAlignment="Right" VerticalAlignment="Bottom"
+                Margin="0,0,24,16" Click="PS3SystemMonitor_Click"/>
 		<TextBlock HorizontalAlignment="Left" Margin="273,20,0,0" VerticalAlignment="Top" Text="Welcome to PS Multi Tools" FontSize="36" FontWeight="Bold"/>
 
 		<Image x:Name="PS1Image" HorizontalAlignment="Left" Height="84" Margin="39,96,0,0" VerticalAlignment="Top" Width="84" UseLayoutRounding="True" Cursor="Hand" Source="/Images/PS1.png" PointerPressed="PS1Image_PointerPressed"/>

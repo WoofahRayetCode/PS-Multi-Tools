@@ -1,0 +1,50 @@
+<Window xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="PSMultiTools.PS3.Tools.PS3SystemMonitor"
+        Title="PS3 System Monitor &amp; Fan Control" Width="800" Height="690" MinWidth="620" MinHeight="520"
+        RequestedThemeVariant="Dark" WindowStartupLocation="CenterScreen">
+  <ScrollViewer>
+    <StackPanel Margin="24" Spacing="16">
+      <TextBlock Text="PS3 System Monitor" FontSize="26" FontWeight="SemiBold"/>
+      <TextBlock Text="Live temperatures and fan controls through webMAN MOD" Opacity="0.7" TextWrapping="Wrap"/>
+      <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+        <TextBox x:Name="AddressBox" Watermark="PS3 IP address or hostname"/>
+        <Button Grid.Column="1" x:Name="ConnectButton" Content="Connect" Click="Connect_Click"/>
+      </Grid>
+      <TextBlock x:Name="StatusText" Text="Enter your PS3 address. HEN and webMAN must be running." TextWrapping="Wrap"/>
+      <Grid ColumnDefinitions="*,*,*" ColumnSpacing="12">
+        <Border Background="#243349" CornerRadius="8" Padding="16">
+          <StackPanel Spacing="8"><TextBlock Text="CPU" Opacity="0.7"/><TextBlock x:Name="CpuText" Text="—" FontSize="30"/></StackPanel>
+        </Border>
+        <Border Grid.Column="1" Background="#243349" CornerRadius="8" Padding="16">
+          <StackPanel Spacing="8"><TextBlock Text="RSX" Opacity="0.7"/><TextBlock x:Name="RsxText" Text="—" FontSize="30"/></StackPanel>
+        </Border>
+        <Border Grid.Column="2" Background="#243349" CornerRadius="8" Padding="16">
+          <StackPanel Spacing="8"><TextBlock Text="FAN" Opacity="0.7"/><TextBlock x:Name="FanText" Text="—" FontSize="30"/></StackPanel>
+        </Border>
+      </Grid>
+      <TextBlock x:Name="UpdatedText" Text="No readings yet" Opacity="0.7"/>
+      <TextBlock x:Name="InfoText" Text="System information appears after connecting." TextWrapping="Wrap"/>
+      <Border Background="#202A38" CornerRadius="8" Padding="16">
+        <StackPanel Spacing="12">
+          <TextBlock Text="Fan control" FontSize="19" FontWeight="SemiBold"/>
+          <TextBlock Text="Choose a mode and press Apply. Monitoring never changes fan settings." TextWrapping="Wrap" Opacity="0.8"/>
+          <ComboBox x:Name="ModeBox" SelectedIndex="0" HorizontalAlignment="Stretch" SelectionChanged="Mode_Changed">
+            <ComboBoxItem Content="Dynamic — target temperature"/>
+            <ComboBoxItem Content="Manual — fixed fan speed"/>
+            <ComboBoxItem Content="Automatic #2"/>
+            <ComboBoxItem Content="SYSCON — console fan controller"/>
+          </ComboBox>
+          <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+            <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+              <TextBlock x:Name="ValueLabel" Text="Target °C" VerticalAlignment="Center"/>
+              <NumericUpDown x:Name="ValueBox" Minimum="60" Maximum="80" Value="68" Increment="1" FormatString="0" Width="110"/>
+            </StackPanel>
+            <Button Grid.Column="1" x:Name="ApplyButton" Content="Apply fan setting" IsEnabled="False" Click="Apply_Click"/>
+          </Grid>
+          <TextBlock x:Name="CommandText" TextWrapping="Wrap"/>
+        </StackPanel>
+      </Border>
+      <Button Content="Open full webMAN interface" Click="OpenWebMAN_Click" HorizontalAlignment="Left"/>
+    </StackPanel>
+  </ScrollViewer>
+</Window>

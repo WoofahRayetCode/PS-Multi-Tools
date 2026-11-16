@@ -26,6 +26,7 @@ public partial class PS3Menu : UserControl
     private bool IswebMANMODCommandExecuted = false;
 
     public string SharedConsoleAddress = "";
+    private PS3SystemMonitor? _systemMonitor;
 
     public PS3Menu()
     {
@@ -1237,6 +1238,16 @@ public partial class PS3Menu : UserControl
         {
             ShowMissingIPMessage();
         }
+    }
+
+    private void OpenSystemMonitor_Click(object? sender, RoutedEventArgs e)
+    {
+        if (_systemMonitor != null) { _systemMonitor.Activate(); return; }
+        var monitor = new PS3SystemMonitor { ConsoleAddress = SharedConsoleAddress };
+        _systemMonitor = monitor;
+        monitor.Closed += (_, _) => _systemMonitor = null;
+        monitor.AddressConnected = address => FTPIPTextBox.Text = address;
+        monitor.Show();
     }
 
     private void OpenWebGUICelcius_Click(object? sender, RoutedEventArgs e)

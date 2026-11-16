@@ -333,3 +333,13 @@ This repository contains over a decade of custom and specific PlayStation-relate
 - Started from scratch early 2023 and added first support for PS4 & PS5
 - First release of v13 with source code in 2023
 - Switch to C# and Avalonia in late 2025 - beginning 2026 with release for macOS, Linux and FreeBSD
+
+## PS3 System Monitor and fan controls
+
+Click **PS3 System Monitor** on the Home screen, or open the PS3 library and choose **Tools > System Monitor & Fan Control**. The native panel uses the PS3 address from Settings; you can also enter a hostname or HTTP address with a custom port. Enable HEN and webMAN MOD on the console first.
+
+CPU/RSX temperatures and fan speed refresh every five seconds. Firmware, webMAN version, free storage, free memory, and current fan-mode information refresh every thirty seconds. Failed reads clear the values and disable fan controls until fresh telemetry returns. Disconnecting or closing the window cancels outstanding requests.
+
+Monitoring makes no fan changes. Choose Dynamic (60-80 degrees Celsius), Manual (20-95%), Automatic #2, or SYSCON and press **Apply fan setting** to send a change. webMAN's configured minimum/maximum fan limits can further constrain manual speed. Commands are not automatically retried after a failure; a failed response may still mean the console received the command. The existing full webMAN browser remains available from the panel.
+
+The monitor uses webMAN's `/temp.js` and `/cpursx.ps3` endpoints. It displays selected system fields rather than the raw page, which includes console identifiers. Fan commands are covered by mocked HTTP regression tests; ordinary tests never contact a console or change its settings.

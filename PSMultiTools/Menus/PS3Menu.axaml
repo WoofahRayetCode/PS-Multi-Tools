@@ -8,6 +8,7 @@
 		<Menu x:Name="MainMenu">
 			<MenuItem Header="Library"/>
 			<MenuItem Header="Tools">
+                <MenuItem Header="System Monitor &amp; Fan Control" Click="OpenSystemMonitor_Click"/>
 				<MenuItem Header="Batch Rename Utility" x:Name="BatchRenameMenuItem" Click="BatchRenameMenuItem_Click">
 					<ToolTip.Tip>
 						This utility allows you to easily rename folders, ISOs and PKG files with a simple click. This keeps your PS3 backups more organized and can help if it doesn't get detected by webMAN-MOD.

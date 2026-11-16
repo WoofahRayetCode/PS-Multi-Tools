@@ -9,11 +9,43 @@ using PSMultiTools.PS4;
 using PSMultiTools.PS5;
 using PSMultiTools.PSP;
 using PSMultiTools.PSV;
+using PSMultiTools.PS3.Tools;
+using Avalonia.Interactivity;
+using IniParser;
+using IniParser.Model;
+using System;
+using System.IO;
 
 namespace PSMultiTools
 {
     public partial class MainWindow : Window
     {
+        private PS3SystemMonitor? _systemMonitor;
+
+        private void PS3SystemMonitor_Click(object? sender, RoutedEventArgs e)
+        {
+            if (_systemMonitor != null) { _systemMonitor.Activate(); return; }
+            string path = Path.Combine(Environment.CurrentDirectory, "psmt-config.ini");
+            var parser = new FileIniDataParser();
+            string address = "";
+            try { if (File.Exists(path)) address = parser.ReadFile(path)["PS3 Tools"]["IP"] ?? ""; }
+            catch (Exception ex) { System.Diagnostics.Trace.TraceWarning(ex.Message); }
+            var monitor = new PS3SystemMonitor { ConsoleAddress = address };
+            _systemMonitor = monitor;
+            monitor.Closed += (_, _) => _systemMonitor = null;
+            monitor.AddressConnected = value =>
+            {
+                try
+                {
+                    IniData config = File.Exists(path) ? parser.ReadFile(path) : new IniData();
+                    config["PS3 Tools"]["IP"] = value;
+                    parser.WriteFile(path, config);
+                }
+                catch (Exception ex) { System.Diagnostics.Trace.TraceWarning(ex.Message); }
+            };
+            monitor.Show();
+        }
+
         public MainWindow()
         {
             InitializeComponent();
